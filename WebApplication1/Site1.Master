@@ -1,0 +1,50 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="WebApplication1.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="divheader" style="background-color:lightpink; color:red;text-align:center;font-size:xx-large">
+            welcome to my web application
+
+        </div>
+
+        <div id="divmenu" style="background-color:hotpink;color:blueviolet;text-align:center;font-size:small">
+
+            <asp:HyperLink ID="h1home" runat="server" NavigateUrl="~/Home.aspx" Text="Home"></asp:HyperLink>
+
+            &nbsp;
+            <asp:HyperLink ID="h1mission" runat="server" NavigateUrl="~/mission.aspx" Text="mission"></asp:HyperLink>
+            &nbsp;
+            <asp:HyperLink ID="h1about" runat="server" NavigateUrl="~/about.aspx" Text="about"></asp:HyperLink>
+        </div>
+
+
+        <div id="divcontent">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+
+        <div id="divfooter" style="background-color:azure">
+            <fieldset style="border:dotted blue;color:brown">
+                <legend>Contact us</legend>
+                Address:123,xyz street,abc city<br />
+                phone:1234567890<br />
+                email:info@gmail.com<br />
+                Website:www.xyz.com<br />
+
+            </fieldset>
+
+        </div>
+
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,64 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="CBsite.master.cs" Inherits="WebApplication1.CBsite" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">    
+
+
+        <table style="width: 100%">
+            <tr>
+                <td colspan="2">
+                    <asp:Image ID="imgHeader" runat="server" Width="100%" Height="100"
+                        ImageUrl="~/images/header.png" /></td>
+            </tr>
+            <tr>
+                <td style="background-color: bisque; width: 25%; vertical-align: top">
+                    <b>Courses Offered:</b>
+                    <br />
+                    <center>
+                        <asp:HyperLink ID="hlCS" runat="server" Text="CSharp" NavigateUrl="~/CSharp.aspx" />
+                        <br />
+                        <asp:HyperLink ID="hlAsp" runat="server" Text="Asp.Net WebForms" NavigateUrl="~/Asp.aspx" />
+                        <br />
+                        <asp:HyperLink ID="hlMvc" runat="server" Text="Asp.Net MVC" NavigateUrl="~/Mvc.aspx" />
+                        <br />
+                        <asp:HyperLink ID="hlSql" runat="server" Text="Sql Server" NavigateUrl="~/Sql.aspx" />
+                    </center>
+                    <br />
+                    <br />
+                    <b>Start Date: </b>
+                    <asp:ContentPlaceHolder ID="cphDate" runat="server" />
+                    <br />
+                    <b>Batch Time: </b>
+                    <asp:ContentPlaceHolder ID="cphTime" runat="server" />
+                    <br />
+                    <b>Course Fees: </b>
+                    <asp:ContentPlaceHolder ID="cphFees" runat="server" />
+                    <br />
+                    <b>Faculty: </b>
+                    <asp:Label ID="lblFaculty" runat="server" />
+                </td>
+                <td style="vertical-align: top; width: 75%; background-color: azure">
+                    <asp:ContentPlaceHolder ID="cphBody" runat="server" />
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <asp:Image ID="imgFooter" runat="server" Width="100%" Height="50" ImageUrl="~/images/footers.png" />
+                </td>
+            </tr>
+        </table>
+
+
+
+        
+    </form>
+</body>
+</html>
